@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Example for JS</title>
+        <style>
+            .move {
+                background-color: #00f0f0;
+                padding: 15px;
+                font-family: tahoma;
+                border: 4px solid #0f0f;
+            }
+            .out {
+                border: 4px solid #0f0f;
+                background-color: #ffcc11;
+                padding: 10px;
+                font-family: tahoma;
+                color: red;
+            }
+        </style>
+    </head>
+    <body>
+        <h5></h5>
+        <h1  id="welcom"></h1>
+        <h2 style="font-family: tahoma;">
+            <p id="data">wlcom to my website</p>
+        </h2 >
+        <h3>javascript 101 </h3>
+        <span id="studio">
+            <p  class="jatag">first</p>
+            <p class="jatag">second</p>
+            <p class="jatag">third</p>
+        </span>
+        <h3>great language </h3>
+
+        <b id="para">Welcom</b><u>to</u><i>javascript</i>
+        <b id="parent"><u>welcom_to</u><i>JS</i><p>tool to control Effect</p>
+        </b>
+        
+        <font id="finfo" color="#FF0000" size = '3' face = 'Courier New'></font>
+        <br>
+        <b id="bval">welcom to website</b>
+        <b id="bval1">welcom to website 1</b>
+
+        <button id="binterval">good interval</button>
+        <hr>
+        <button id="target" style="margin-top:50px ;">wlocm</button>
+        <button id="block">Hello for this word</button>
+        <script type="text/javascript">
+            var welcom = document.getElementById ("welcom");
+            welcom.innerText = "data javascipt";
+            var parent = welcom.parentNode;
+            // parent.removeChild(welcom);
+            // يمكن التعامل مع الكود الاصلي
+            // p.setAttribute("style","font-family=Tahoma");
+            // يتم اختصار الكود من خلال var (.....)
+            document.getElementById("welcom").setAttribute("style","font-family=Tahoma");
+            
+            // var content = welcom.innerText;
+            // welcom.innerText = "www.abdalqader.com";
+            // welcom.innerHTML = "<font color='#ff0000'><u>www.google.com</u></font>";
+            // alert(content)
+            var node = document.createElement("b");  
+            node.innerText = "welcom to DOM !";
+            node.setAttribute ("color","#0000ff");
+            welcom.appendChild(node);
+            var para = document.getElementById("data");
+            var h2_node = para.parentNode;
+            // h2_node.removeAttribute("style");
+            h2_node.innerText = "www.abdalqade.com";
+            // code setattribute is not active
+            h2_node.setAttribute("color","#ff0000");
+            h2_node.setAttribute("size","5");
+            var font = document.getElementById('finfo');
+            font.innerText = "set attribute";
+            font.setAttribute("color","#0000ff");
+            font.setAttribute("size","5");
+            var fontname = font.getAttribute("face");
+            // alert(fontname);
+            var b = document.body ;
+            // b.innerHTML = "<h4>java script</h4>";
+            b.setAttribute("color","#ff0000");
+
+            var nodes = document.getElementsByTagName("h3");
+            var text = nodes[1].innerText;
+
+            // alert(text);
+            var jsv = document.getElementsByClassName("jatag");
+            // alert(jsv.length);
+            for(i = 0; i < jsv.length;i++)
+            {
+            nod = jsv[i];
+            nod.setAttribute("style","color:#00ff00") ;
+            }
+            jsv[2].setAttribute("style","color:#00ff00");
+            // alert(jsv[2].innerText);
+            var bval = document.getElementById("para");
+            bval.nodevalue   ;
+            // alert(bval.nodeName);
+            // alert(bval.nodeType);
+            // it worked when nodevalue con Attribute and Text
+            // alert(bval.nodevalue);
+            var text_node = document.createTextNode("www.abdalqader.com");
+            var h = document.getElementsByTagName("h5");
+            h[0].appendChild(text_node);
+            // alert(text_node.nodeValue);
+
+
+            // creat code html in java script
+            var b_node = document.createElement("b");
+            var u_node = document.createElement("u");
+            var i_node = document.createElement("i");
+
+            b_node.innerText = "wlcom";
+            u_node.innerText = "to";
+            i_node.innerText = "java script";
+
+            var body_node = document.body;
+
+            body_node.appendChild(b_node);
+            body_node.appendChild(u_node);
+            body_node.appendChild(i_node);
+            var are = document.getElementById("bval");
+            var are1 = document.getElementById("bval1");
+
+            // a way to control css langauge 
+            // one
+            are.style.color = "#0000ff";
+            are.style.fontFamily = "tahoma";
+            are.style.backgroundColor = "#fff000";
+            are.style.padding = "40px";
+            // two
+            are.setAttribute("style","color:#00ff00;background-color:#fff000;font-family:tahoma;padding:40px;font-size:20px");
+
+            // Events
+            var new_node = document.createElement;
+            new_node.innerHTML = "<div><h1>new page</h1><p>this is new page in the website</p></div>";
+            
+            are.onclick = on;
+            are1.onmouseenter = on;
+            are1.onmouseout = ot;
+
+            function on(e) {
+                this.setAttribute("class","move");
+                this.appendChild(i_node);
+                // this.style.border = "4px solid black";
+                // this.style.color = "#ff0000";
+                // this.style.backgroundColor = "#00f0f0";
+                // are1.style.padding = "40px";
+                // not active
+                // are.appendChild(new_node);
+
+                // alert("welcom to events");
+            }
+            // this تؤدي الى نفس ال node
+            function ot(e) {
+                this.setAttribute("class","out");
+                this.removeChild(i_node);
+                
+
+
+                // var unode = bval.nextSibling;
+                // this.appendChild(u_node);
+
+                // if(unode.nodeType == 1)
+                // alert("tag");
+                // else if(unode.nodeType == 3)
+                // alert("text");
+                
+                // this.style.border = "4px solid #ffcc11";
+                // this.style.color = "#0000ff";
+                // this.style.backgroundColor = "#00ff00";
+                // this.style.padding = "40px";
+
+            }
+            // example parent node 
+            var father = bval.parentNode;
+            // alert(father.nodeName);
+
+            var parent_node = document.getElementById("parent");
+            var new_Child = parent_node.childNodes[2];
+            var len = new_Child.childNodes.length;
+            for (i = 0 ; i <  len; i++)
+            {
+                // alert(parent_node.childNodes[i].innerHTML);
+            }
+            // alert(new_Child.innerHTML);
+
+            // set timeout
+            the_t = setTimeout(function(){
+                // alert("welcom to java script");
+                // use clearTimeout
+                clearTimeout(the_t);
+            },4000);
+            // use interval تنفيذ الكود لمرات غير محددة
+            i = 1;
+            the_v = setInterval(function(){
+                // alert("wlcom");
+                if (i >= 4)
+                    clearInterval(the_v);
+                i++;
+            },4000);
+
+            // use setInterval in animation 
+            var ex_interval = document.getElementById("binterval");
+            var x = false;
+            n = setInterval(function(){
+                h = ex_interval.clientWidth;
+                h = h + 5;
+                ex_interval.style.width = h + 'px';
+                if(h >= 200)
+                    clearInterval(n);
+                i++;
+                if (x == false)
+                    // ex_interval.style.backgroundColor = '#00ff00';
+                    ex_interval.style.color = "#ff0000";
+                else
+                    ex_interval.style.color = "#0000ff";
+                x = !x;
+                
+            },100);
+
+            var cnode = document.getElementById("target");
+            var bnode = document.getElementById("block");
+            bnode.style.visibility = "hidden";
+            var s = false;
+            cnode.onclick = clk;
+
+            function clk(e)
+            {
+                if(s == false)
+                {
+                    bnode.style.visibility = 'visible';
+                    bnode.style.width = '250px';
+                }
+
+
+                g = bnode.clientHeight;
+
+
+                var the_i = setInterval(function(){
+
+                    if(s == false)
+                    {
+                        g = g + 10;
+                        bnode.style.height = g + 'px';
+                        
+                    }
+                    else
+                    {
+                        g = g - 10;
+                        bnode.style.height = g + 'px';
+                    }
+                    // false مغلقة 
+                    if((s == false) && (bnode.clientHeight >= 200))
+                    {
+                        clearInterval(the_i);
+                        s = true;
+
+                    }
+                    // true مفتوحة
+                    else if((s == true) && (bnode.clientHeight >= 2))
+                    {
+                        clearInterval(the_i);
+                        s = false;
+                        bnode.style.visibility = 'hidden';
+
+                    }
+                }         
+                ,100);
+            }
+            var l = 50;
+            var the_e = setInterval(function(){
+                cnode.style.position = 'relative';
+                cnode.style.left = l + 'px';
+                l = l + 5;
+                if(l >= 400)
+                    clearInterval(the_e);
+                i++;
+            },100);
+        </script>
+    </body>
+</html>
